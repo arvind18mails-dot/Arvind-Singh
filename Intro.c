@@ -1,6 +1,7 @@
 #include <stdio.h>
 
  int main(){
+   
     int age;
     printf("Enter age");
     scanf(" %d",&age);
@@ -17,7 +18,7 @@
     scanf("%d",&num1);
     printf("Enter the num2:");
     scanf("%d",&num2);
-    // int sum = num1 + num2; --------for example -------
+    // int sum = num1 + num2; -------- for example -------
     printf("sum is %d",num1+num2);  
 
 printf("Arvind Singh");
